@@ -10,7 +10,7 @@ Wir, Team Pasesa (Pascal, Seraphin und Sasa), kreieren ein 2D „Point&Click“ 
 * Photoshop
 
 ## 1.4 Webauftritt
-* HTML-Seite um Spiel herum
+* HTML + PHP-Seite um Spiel herum
 * Spiel als WebGL eingebunden, läuft durch JavaScript
 
 ## 1.5 Meilensteine
